@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plugbench"
+version = "1.0.0"
+description = "A small workbench of agent plugin examples with a tool to list, search, validate, install, index and scaffold them."
+authors = [{ name = "Aryanmouli Cherupalli" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+plugbench = "plugbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

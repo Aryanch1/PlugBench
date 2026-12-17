@@ -1,0 +1,99 @@
+{
+  "name": "plugbench",
+  "plugins": [
+    {
+      "name": "api-sentinel",
+      "version": "1.0.0",
+      "description": "Check an API surface for contract drift before it breaks a client.",
+      "category": "engineering",
+      "capabilities": [
+        "contract checks",
+        "status code review",
+        "schema diff notes"
+      ],
+      "surfaces": [
+        "skills",
+        "commands"
+      ],
+      "path": "plugins/api-sentinel"
+    },
+    {
+      "name": "doc-polish",
+      "version": "1.0.0",
+      "description": "Polish technical writing until the first screen answers the reader.",
+      "category": "productivity",
+      "capabilities": [
+        "structure review",
+        "plain language edits",
+        "example checks"
+      ],
+      "surfaces": [
+        "skills"
+      ],
+      "path": "plugins/doc-polish"
+    },
+    {
+      "name": "meeting-brief",
+      "version": "1.0.0",
+      "description": "Turn meeting notes into decisions, owners and dated next steps.",
+      "category": "productivity",
+      "capabilities": [
+        "decision extraction",
+        "owner assignment",
+        "follow up drafting"
+      ],
+      "surfaces": [
+        "skills"
+      ],
+      "path": "plugins/meeting-brief"
+    },
+    {
+      "name": "release-notes",
+      "version": "1.0.0",
+      "description": "Turn merged changes into release notes a user can actually read.",
+      "category": "engineering",
+      "capabilities": [
+        "changelog drafting",
+        "change grouping",
+        "breaking change flags"
+      ],
+      "surfaces": [
+        "skills",
+        "commands"
+      ],
+      "path": "plugins/release-notes"
+    },
+    {
+      "name": "repo-scout",
+      "version": "1.0.0",
+      "description": "Scout an unfamiliar repository and map where real work happens.",
+      "category": "engineering",
+      "capabilities": [
+        "repo mapping",
+        "entry point tracing",
+        "risk spotting"
+      ],
+      "surfaces": [
+        "skills",
+        "commands",
+        "hooks.json"
+      ],
+      "path": "plugins/repo-scout"
+    },
+    {
+      "name": "standup-brief",
+      "version": "1.0.0",
+      "description": "Build a tight daily standup brief from yesterday, today and blockers.",
+      "category": "productivity",
+      "capabilities": [
+        "daily brief",
+        "blocker surfacing",
+        "priority ordering"
+      ],
+      "surfaces": [
+        "skills"
+      ],
+      "path": "plugins/standup-brief"
+    }
+  ]
+}
