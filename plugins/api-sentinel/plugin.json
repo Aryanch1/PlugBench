@@ -1,0 +1,12 @@
+{
+  "name": "api-sentinel",
+  "version": "1.0.0",
+  "description": "Check an API surface for contract drift before it breaks a client.",
+  "author": "Aryanmouli Cherupalli",
+  "category": "engineering",
+  "capabilities": [
+    "contract checks",
+    "status code review",
+    "schema diff notes"
+  ]
+}
