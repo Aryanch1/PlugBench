@@ -1,0 +1,12 @@
+{
+  "name": "repo-scout",
+  "version": "1.0.0",
+  "description": "Scout an unfamiliar repository and map where real work happens.",
+  "author": "Aryanmouli Cherupalli",
+  "category": "engineering",
+  "capabilities": [
+    "repo mapping",
+    "entry point tracing",
+    "risk spotting"
+  ]
+}

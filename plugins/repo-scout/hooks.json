@@ -1,0 +1,9 @@
+{
+  "hooks": [
+    {
+      "event": "session_start",
+      "action": "remind",
+      "message": "State the goal and the proof of done before changing code."
+    }
+  ]
+}
