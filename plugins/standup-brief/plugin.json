@@ -1,0 +1,12 @@
+{
+  "name": "standup-brief",
+  "version": "1.0.0",
+  "description": "Build a tight daily standup brief from yesterday, today and blockers.",
+  "author": "Aryanmouli Cherupalli",
+  "category": "productivity",
+  "capabilities": [
+    "daily brief",
+    "blocker surfacing",
+    "priority ordering"
+  ]
+}
