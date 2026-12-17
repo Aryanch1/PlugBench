@@ -1,0 +1,12 @@
+{
+  "name": "release-notes",
+  "version": "1.0.0",
+  "description": "Turn merged changes into release notes a user can actually read.",
+  "author": "Aryanmouli Cherupalli",
+  "category": "engineering",
+  "capabilities": [
+    "changelog drafting",
+    "change grouping",
+    "breaking change flags"
+  ]
+}
