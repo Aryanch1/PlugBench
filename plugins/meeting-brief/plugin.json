@@ -1,0 +1,12 @@
+{
+  "name": "meeting-brief",
+  "version": "1.0.0",
+  "description": "Turn meeting notes into decisions, owners and dated next steps.",
+  "author": "Aryanmouli Cherupalli",
+  "category": "productivity",
+  "capabilities": [
+    "decision extraction",
+    "owner assignment",
+    "follow up drafting"
+  ]
+}
