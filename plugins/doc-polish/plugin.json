@@ -1,0 +1,12 @@
+{
+  "name": "doc-polish",
+  "version": "1.0.0",
+  "description": "Polish technical writing until the first screen answers the reader.",
+  "author": "Aryanmouli Cherupalli",
+  "category": "productivity",
+  "capabilities": [
+    "structure review",
+    "plain language edits",
+    "example checks"
+  ]
+}
